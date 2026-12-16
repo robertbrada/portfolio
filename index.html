@@ -2,12 +2,16 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/portfolio/favicon-punk.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Robert Brada - Apps and software</title>
-    <meta
-      name="description"
-      content="Software engineer from Prague. I design and build my own apps: MacAway, BlinkMate, PromptBar, Joinable and Klavi."
+    <link rel="icon" type="image/png" sizes="96x96" href="/portfolio/favicon.png" />
+    <link rel="apple-touch-icon" href="/portfolio/apple-touch-icon.png" />
+
+    <!-- The {{…}} values come from src/pageMeta.ts. -->
+    <title>Robert Brada - Software engineer from Prague</title>
+    <meta name="description" content="I work on ZKPassport at Aztec Labs. In my own time, I design and build apps: MacAway, BlinkMate, PromptBar, Joinable and Klavi." />
+    <link
+      rel="canonical"
+      href="https://robertbrada.github.io/portfolio/"
     />
 
     <!-- The Satoshi licence does not allow keeping the font file in a public repo. -->
@@ -17,19 +21,48 @@
       href="https://api.fontshare.com/v2/css?f[]=satoshi@1&display=swap"
     />
 
-    <!-- Open Graph / Facebook -->
-    <meta property="og:title" content="Robert Brada - Software Engineer" />
-    <meta property="og:description" content="Full-stack developer with a frontend focus, building products end to end" />
-    <meta property="og:image" content="https://robertbrada.github.io/portfolio/punk-colored.jpg" />
-    <meta property="og:url" content="https://robertbrada.github.io/portfolio" />
+    <!-- Link preview. X uses the og: values too. -->
     <meta property="og:type" content="website" />
-
-    <!-- Twitter -->
-    <!-- <meta name="twitter:card" content="summary" /> -->
+    <meta property="og:site_name" content="Robert Brada" />
+    <meta property="og:title" content="Robert Brada - Software engineer from Prague" />
+    <meta property="og:description" content="I work on ZKPassport at Aztec Labs. In my own time, I design and build apps: MacAway, BlinkMate, PromptBar, Joinable and Klavi." />
+    <meta
+      property="og:url"
+      content="https://robertbrada.github.io/portfolio/"
+    />
+    <meta
+      property="og:image"
+      content="https://robertbrada.github.io/portfolio/link-preview.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Robert Brada, software engineer from Prague, with the icons of his five apps"
+    />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Robert Brada - Software Engineer" />
-    <meta name="twitter:description" content="Full-stack developer with a frontend focus, building products end to end" />
-    <meta name="twitter:image" content="https://robertbrada.github.io/portfolio/punk-colored.jpg" />
+
+    <!-- Tells search engines who this site is about. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Robert Brada",
+        "url": "https://robertbrada.github.io/portfolio/",
+        "jobTitle": "Software engineer",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Aztec Labs",
+          "url": "https://aztec.network/"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/robert-brada-252474112/",
+          "https://x.com/0xrbrada",
+          "https://github.com/robertbrada"
+        ]
+      }
+    </script>
+
     <script
       defer
       data-domain="robertbrada.github.io/portfolio"
@@ -60,7 +93,7 @@
         }
       })();
     </script>
-    <script type="module" crossorigin src="/portfolio/assets/index-BEQWqh7I.js"></script>
+    <script type="module" crossorigin src="/portfolio/assets/index-C-xW3Xh7.js"></script>
     <link rel="stylesheet" crossorigin href="/portfolio/assets/index-DhJuZsis.css">
   </head>
   <body>

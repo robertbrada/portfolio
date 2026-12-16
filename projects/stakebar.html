@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/portfolio/favicon.png" />
+    <link rel="apple-touch-icon" href="/portfolio/apple-touch-icon.png" />
+
+    <!-- The {{…}} values come from src/pageMeta.ts. -->
+    <title>StakeBar: simple staking on Cosmos - Robert Brada</title>
+    <meta name="description" content="An app that picks good validators for you, so staking on Cosmos takes less work. Designed and mostly built by Robert Brada at RockawayX." />
+    <link
+      rel="canonical"
+      href="https://robertbrada.github.io/portfolio/projects/stakebar"
+    />
+
+    <!-- The Satoshi licence does not allow keeping the font file in a public repo. -->
+    <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://api.fontshare.com/v2/css?f[]=satoshi@1&display=swap"
+    />
+
+    <!-- Link preview. X uses the og: values too. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Robert Brada" />
+    <meta property="og:title" content="StakeBar: simple staking on Cosmos - Robert Brada" />
+    <meta property="og:description" content="An app that picks good validators for you, so staking on Cosmos takes less work. Designed and mostly built by Robert Brada at RockawayX." />
+    <meta
+      property="og:url"
+      content="https://robertbrada.github.io/portfolio/projects/stakebar"
+    />
+    <meta
+      property="og:image"
+      content="https://robertbrada.github.io/portfolio/link-preview.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Robert Brada, software engineer from Prague, with the icons of his five apps"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Tells search engines who this site is about. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Robert Brada",
+        "url": "https://robertbrada.github.io/portfolio/",
+        "jobTitle": "Software engineer",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Aztec Labs",
+          "url": "https://aztec.network/"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/robert-brada-252474112/",
+          "https://x.com/0xrbrada",
+          "https://github.com/robertbrada"
+        ]
+      }
+    </script>
+
+    <script
+      defer
+      data-domain="robertbrada.github.io/portfolio"
+      src="https://plausible.io/js/script.js"
+    ></script>
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-FHY7NDL5DS"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-FHY7NDL5DS");
+    </script>
+    <!-- GitHub Pages SPA redirect handler -->
+    <script>
+      // Check if we were redirected from 404.html
+      (function () {
+        var redirect = sessionStorage.redirect;
+        delete sessionStorage.redirect;
+        if (redirect && redirect !== location.pathname) {
+          history.replaceState(null, null, redirect);
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="/portfolio/assets/index-C-xW3Xh7.js"></script>
+    <link rel="stylesheet" crossorigin href="/portfolio/assets/index-DhJuZsis.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
