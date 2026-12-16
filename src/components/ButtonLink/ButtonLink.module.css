@@ -1,0 +1,50 @@
+.button-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  height: 2.5rem;
+  padding: 0 0.95rem 0 1.1rem;
+  border-radius: 999px;
+  background: var(--color-ink);
+  color: #fff;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.button-link:active {
+  transform: scale(0.97);
+}
+
+.button-link__icon {
+  opacity: 0.65;
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.button-link--soft {
+  height: 2rem;
+  padding: 0 0.75rem 0 0.9rem;
+  background: #eef0f4;
+  color: var(--color-ink);
+  font-size: 0.875rem;
+}
+
+@media (hover: hover) {
+  .button-link:hover {
+    background: #2c303a;
+  }
+
+  .button-link--soft:hover {
+    background: #e2e5eb;
+  }
+
+  .button-link:hover .button-link__icon {
+    opacity: 1;
+    transform: translate(1px, -1px);
+  }
+}

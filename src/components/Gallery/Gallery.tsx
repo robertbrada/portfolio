@@ -60,6 +60,12 @@ export const Gallery = ({ images, firstImage }: GalleryProps) => {
     setPage([page + newDirection, newDirection]);
   };
 
+  // A click anywhere else closes the gallery, so it must not get past the arrows.
+  const handleArrowClick = (event: React.MouseEvent, newDirection: number) => {
+    event.stopPropagation();
+    paginate(newDirection);
+  };
+
   // Function to handle the Escape key press
   const handleKeyDown = (event: { key: string }) => {
     if (event.key === 'ArrowRight') {
@@ -135,10 +141,10 @@ export const Gallery = ({ images, firstImage }: GalleryProps) => {
           )}
         </motion.div>
       </AnimatePresence>
-      <div className="next" onClick={() => paginate(1)}>
+      <div className="next" onClick={(event) => handleArrowClick(event, 1)}>
         {'‣'}
       </div>
-      <div className="prev" onClick={() => paginate(-1)}>
+      <div className="prev" onClick={(event) => handleArrowClick(event, -1)}>
         {'‣'}
       </div>
     </>

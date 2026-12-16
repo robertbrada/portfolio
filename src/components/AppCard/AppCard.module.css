@@ -1,0 +1,171 @@
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  container-type: inline-size;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+  transition: box-shadow 0.25s ease;
+}
+
+/* A pale tint of the app's own colour, so the icon stays the strongest spot. */
+.card__preview {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  /* Centred while it fits. On a phone it keeps its left side in view instead. */
+  justify-content: safe center;
+  height: min(12rem, 50cqi);
+  padding: 0 1.25rem;
+  overflow: hidden;
+  background: linear-gradient(
+    color-mix(in srgb, var(--card-tint), #fff 40%),
+    var(--card-tint)
+  );
+}
+
+/* A fine line, so the picture and the text below meet with a sharp edge. */
+.card__preview::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  height: 1px;
+  background: rgb(20 22 27 / 0.06);
+}
+
+.card__preview--macaway {
+  --card-tint: #dcefe3;
+  --card-shadow: #0b3d22;
+}
+
+.card__preview--blinkmate {
+  --card-tint: #e5dffa;
+  --card-shadow: #2c1a75;
+}
+
+.card__preview--promptbar {
+  --card-tint: #dde2fb;
+  --card-shadow: #1b2374;
+}
+
+.card__preview--joinable {
+  --card-tint: #eff4bf;
+  --card-shadow: #555c00;
+}
+
+.card__preview--klavi {
+  --card-tint: #d9e4fd;
+  --card-shadow: #0c2a80;
+}
+
+/*
+ * All windows share one frame: the same top line, corners, edge and shadow.
+ * The pictures are cut below a full line of text, so nothing is sliced.
+ */
+.card__window {
+  position: relative;
+  flex-shrink: 0;
+  height: 85.5%;
+  border-radius: 0.75rem 0.75rem 0 0;
+  box-shadow:
+    0 0 0 1px rgb(20 22 27 / 0.08),
+    0 2px 6px rgb(20 22 27 / 0.08),
+    0 1rem 2.25rem -0.5rem
+      color-mix(in srgb, var(--card-shadow) 45%, transparent);
+  transform-origin: 50% 100%;
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* The thin light edge that dark Mac windows have. */
+.card__window::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgb(255 255 255 / 0.14);
+  border-bottom: 0;
+  border-radius: inherit;
+}
+
+.card__preview--klavi .card__window {
+  border-radius: 2.75rem 2.75rem 0 0;
+}
+
+.card__screenshot {
+  width: auto;
+  max-width: none;
+  height: 100%;
+  border-radius: inherit;
+}
+
+.card__header {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  padding: 1.25rem 1.25rem 0;
+}
+
+.card__icon {
+  flex-shrink: 0;
+  width: 3rem;
+}
+
+.card__name {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+}
+
+/* Stretches over the whole card. */
+.card__link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.card__link:focus-visible {
+  outline: none;
+}
+
+.card:has(.card__link:focus-visible) {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+.card__tagline {
+  color: var(--color-ink-2);
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  text-wrap: balance;
+}
+
+.card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: auto;
+  padding: 1rem 1.25rem 1.25rem;
+}
+
+/* Lifted above the stretched link, so it can be clicked on its own. */
+.card__action {
+  position: relative;
+  z-index: 1;
+  flex-shrink: 0;
+}
+
+@media (hover: hover) {
+  .card:hover {
+    box-shadow: var(--shadow-card-hover);
+  }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .card:hover .card__window {
+    transform: scale(1.03);
+  }
+}

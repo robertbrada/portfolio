@@ -29,8 +29,14 @@ import promptbarPanel from './assets/images/promptbar/panel.webp';
 import promptbarTags from './assets/images/promptbar/tags.webp';
 import promptbarClipboard from './assets/images/promptbar/clipboard.webp';
 import macawayLanding from './assets/images/macaway/landing.webp';
-import macawaySecurityMode from './assets/images/macaway/security-mode.webp';
+import macawayModes from './assets/images/macaway/modes.webp';
 import macawayHowItWorks from './assets/images/macaway/how-it-works.webp';
+import joinableHome from './assets/images/joinable/home.webp';
+import joinableCompanyList from './assets/images/joinable/company-list.webp';
+import joinableStats from './assets/images/joinable/stats.webp';
+import klaviTablet from './assets/images/klavi/tablet.webp';
+import klaviLessons from './assets/images/klavi/lessons.webp';
+import klaviNote from './assets/images/klavi/note.webp';
 import { Project } from './types';
 
 export interface ProjectImage {
@@ -100,7 +106,6 @@ const images: Record<Project, ProjectImage[]> = {
     { src: stakeCheers, border: false },
     { src: stake1, border: false },
   ],
-  [Project.RobertBrada]: [],
   [Project.Wormhole]: [{ src: wormholeApp, border: false }],
   [Project.Mayan]: [{ src: mayanApp, border: false }],
   [Project.BlinkMate]: [
@@ -151,10 +156,44 @@ const images: Record<Project, ProjectImage[]> = {
       description: 'The landing page explains the idea in three steps',
     },
     {
-      src: macawaySecurityMode,
+      src: macawayModes,
       border: true,
       description:
-        'Two presets decide how soon the Mac locks: relaxed at home, strict in public',
+        'Two modes decide how soon the Mac locks: Normal waits longer, Strict locks sooner',
+    },
+  ],
+  [Project.Joinable]: [
+    {
+      src: joinableHome,
+      border: true,
+      description: 'Pick your time zone and see who is hiring in your hours',
+    },
+    {
+      src: joinableCompanyList,
+      border: true,
+      description: 'Every company on Joinable, sorted by what it does',
+    },
+    {
+      src: joinableStats,
+      border: true,
+      description: 'All the open jobs in numbers',
+    },
+  ],
+  [Project.Klavi]: [
+    {
+      src: klaviTablet,
+      border: true,
+      description: 'Playing Ode to Joy in Klavi',
+    },
+    {
+      src: klaviLessons,
+      border: false,
+      description: 'Lessons are short steps on a path',
+    },
+    {
+      src: klaviNote,
+      border: false,
+      description: 'One note at a time, with the key to press in yellow',
     },
   ],
 };

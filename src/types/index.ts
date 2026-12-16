@@ -1,5 +1,4 @@
 export enum Project {
-  RobertBrada = 'Robert Brada',
   StakeBar = 'StakeBar',
   SDP = 'Smart Delegation App',
   Observatory = 'Observatory',
@@ -11,5 +10,7 @@ export enum Project {
   BlinkMate = 'BlinkMate',
   PromptBar = 'PromptBar',
   MacAway = 'MacAway',
+  Joinable = 'Joinable',
+  Klavi = 'Klavi',
   // Spark = "Spark",
 }

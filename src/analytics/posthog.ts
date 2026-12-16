@@ -1,4 +1,5 @@
 import type { PostHog } from 'posthog-js';
+import type { AppId } from '../apps';
 import { Project } from '../types';
 
 const apiKey = import.meta.env.VITE_POSTHOG_KEY;
@@ -47,9 +48,20 @@ function capture(event: string, properties: Record<string, string>) {
 }
 
 /** Where on the page a tracked link lives. */
-export type LinkLocation = 'description' | 'reference' | 'logo';
+export type LinkLocation =
+  | 'hero'
+  | 'app'
+  | 'work'
+  | 'description'
+  | 'reference'
+  | 'footer';
 
-/** A visitor opened a project from the sidebar or mobile menu. */
+/** A visitor picked an app in the Dock. */
+export function trackAppSelected(appId: AppId) {
+  capture('app_selected', { app: appId });
+}
+
+/** A visitor opened a project page from the homepage. */
 export function trackProjectOpened(project: Project) {
   capture('project_opened', { project });
 }

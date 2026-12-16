@@ -8,12 +8,13 @@ const colorClasses: Record<Project, string> = {
   [Project.Observatory]: 'text-observatory-2',
   [Project.SDP]: 'text-sdp-2',
   [Project.StakeBar]: 'text-stakebar-2',
-  [Project.RobertBrada]: 'text-about-2',
   [Project.Wormhole]: 'text-wormhole-1',
   [Project.Mayan]: 'text-mayan-2',
   [Project.BlinkMate]: 'text-blinkmate-2',
   [Project.PromptBar]: 'text-promptbar-2',
   [Project.MacAway]: 'text-macaway-2',
+  [Project.Joinable]: 'text-joinable-2',
+  [Project.Klavi]: 'text-klavi-2',
 };
 interface AProps {
   project: Project;

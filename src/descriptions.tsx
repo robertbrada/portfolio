@@ -1,12 +1,5 @@
 import { Project } from './types';
 import { A } from './components/A';
-import { LinkedinLogo } from './components/logos/LinkedinLogo';
-import { GithubLogo } from './components/logos/GithubLogo';
-import { XLogo } from './components/logos/XLogo';
-
-const aIconClass =
-  'inline-block transition-transform duration-200 hover:-translate-y-0.5';
-const iconHoverClasses = 'px-1 py-1';
 
 const descriptions: Record<Project, React.ReactNode> = {
   [Project.Trezor]: (
@@ -47,8 +40,8 @@ const descriptions: Record<Project, React.ReactNode> = {
         >
           hackathon
         </A>{' '}
-        project. We got a price for the best projects and later we secured a
-        grant from{' '}
+        project. We won a prize for one of the best projects and later we
+        secured a grant from{' '}
         <A project={Project.CrocoFinance} href="https://app.uniswap.org/">
           Uniswap
         </A>{' '}
@@ -62,7 +55,7 @@ const descriptions: Record<Project, React.ReactNode> = {
         that liquidity providers are exposed to on decentralized exchanges. I
         designed and built the whole UI while my friend was building the
         data-fetching part. We got a ton of positive feedback from the community
-        and this work opened us door for future job offers.
+        and this work opened the door to future job offers.
       </p>
 
       <p className="mt-2">
@@ -106,21 +99,24 @@ const descriptions: Record<Project, React.ReactNode> = {
         <A project={Project.Observatory} href="https://cosmos.network/">
           Cosmos
         </A>{' '}
-        network. To do that the app uses custom global network of sensors to
-        detect location of individuals nodes. It's a very data-heavy app which
-        required a lot of work and attention to detail in order to make it look
-        clean and easy to navigate. We built this app at{' '}
+        network. To do that the app uses a custom global network of sensors to
+        detect the location of individual nodes. It's a very data-heavy app
+        which required a lot of work and attention to detail in order to make it
+        look clean and easy to navigate. We built this app at{' '}
         <A project={Project.Observatory} href="https://rockawayx.com/">
           RockawayX
-        </A>{' '}
+        </A>
         . I was working in the frontend team since its inception. The app is
         complex and building it required a team effort during my stay at{' '}
         <A project={Project.Observatory} href="https://rockawayx.com/">
           RockawayX
         </A>
-        . The app is live and can be viewed at{' '}
-        <A project={Project.Observatory} href="https://observatory.zone/">
-          observatory.zone
+        . The app is no longer online, but you can watch a{' '}
+        <A
+          project={Project.Observatory}
+          href="https://www.loom.com/share/5171607453db4582944da75c53894aee"
+        >
+          demo video
         </A>
         .
       </p>
@@ -152,11 +148,8 @@ const descriptions: Record<Project, React.ReactNode> = {
         after.
       </p>
       <p className="mt-2">
-        The app is live at{' '}
-        <A project={Project.SDP} href="https://smartdelegation.app/">
-          smartdelegation.app
-        </A>{' '}
-        but access is given to paying customers only. However, you can watch a{' '}
+        The app was open to paying customers only and is no longer online, but
+        you can watch a{' '}
         <A
           project={Project.SDP}
           href="https://www.loom.com/share/63751416a2b946baa0fd97af36205485?sid=dbd91a4f-0d60-47e5-be26-7bf2ce6d940a"
@@ -178,101 +171,24 @@ const descriptions: Record<Project, React.ReactNode> = {
         networks for users who didn't want to deal with choosing a validator
         they would delegate their cryptocurrency to. The app picks the best
         validators (in terms of APR and decentralization) for the users. It is
-        built on top of the{' '}
-        <A project={Project.StakeBar} href="https://observatory.zone/">
-          Observatory
-        </A>{' '}
-        project I worked on previously.
+        built on top of the Observatory project I worked on previously.
       </p>
 
       <p className="mt-2">
         I owned this project and I designed it and built it for the most part.
-        The app is still accessible at{' '}
-        <A project={Project.StakeBar} href="https://stakebar.io/">
-          stakebar.io
-        </A>{' '}
-        but it's no longer actively maintained as in the company has shifted its
-        focus to{' '}
+        The app is no longer online because the company has shifted its focus to{' '}
         <A project={Project.StakeBar} href="https://solana.com/">
           Solana
         </A>{' '}
-        projects.
-      </p>
-    </div>
-  ),
-  [Project.RobertBrada]: (
-    <div>
-      <p>
-        I'm a software engineer from Prague who builds products end to end. I
-        started at{' '}
-        <A project={Project.RobertBrada} href="https://satoshilabs.com/">
-          SatoshiLabs
-        </A>
-        , the company behind the{' '}
-        <A project={Project.RobertBrada} href="https://trezor.io/">
-          Trezor
-        </A>{' '}
-        wallet, then spent four years as a founding engineer at{' '}
-        <A project={Project.RobertBrada} href="https://rockawayx.com/">
-          RockawayX
-        </A>{' '}
-        building data-heavy web apps.
-      </p>
-      <p className="mt-2">
-        In August 2025 I joined{' '}
-        <A project={Project.RobertBrada} href="https://aztec.network/">
-          Aztec Labs
-        </A>
-        , where I work on{' '}
-        <A project={Project.RobertBrada} href="https://zkpassport.id/">
-          ZKPassport
-        </A>
-        . It verifies identity without revealing the passport, so you can prove
-        you're over 18 or a citizen of a given country and nothing else. On the
-        side I design and ship my own Mac apps: BlinkMate, PromptBar and
-        MacAway.
-      </p>
-      <p className="mt-2">
-        If you have an idea for a collaboration, I'd love to hear about it.
-        Leave me a message on{' '}
-        <A project={Project.RobertBrada} href="https://x.com/0xrbrada">
-          X
-        </A>{' '}
-        or{' '}
+        projects, but you can watch a{' '}
         <A
-          project={Project.RobertBrada}
-          href="https://www.linkedin.com/in/robert-brada-252474112/"
+          project={Project.StakeBar}
+          href="https://www.loom.com/share/5c6d4e5c89a346798705025e26bfa5e1"
         >
-          LinkedIn
+          demo video
         </A>
         .
       </p>
-      <p className="mt-6">Robert</p>
-      <section className="flex text-slate-400 text-xs font-light gap-2.5 items-center justify-start mt-6">
-        <a href="https://x.com/0xrbrada" target="_blank" className={aIconClass}>
-          <XLogo
-            className={`h-[1.4rem] w-auto display:inline-block cursor-pointer ${iconHoverClasses}`}
-          />
-        </a>
-        <a
-          href="https://www.linkedin.com/in/robert-brada-252474112/"
-          target="_blank"
-          className={aIconClass}
-        >
-          <LinkedinLogo
-            className={`h-[1.6rem] w-auto display:inline-block cursor-pointer ${iconHoverClasses}`}
-          />
-        </a>
-        <a
-          href="https://github.com/robertbrada"
-          target="_blank"
-          className={aIconClass}
-        >
-          <GithubLogo
-            className={`h-[1.6rem] w-auto display:inline-block cursor-pointer ${iconHoverClasses}`}
-          />
-        </a>
-      </section>
     </div>
   ),
   [Project.Wormhole]: (
@@ -293,10 +209,10 @@ const descriptions: Record<Project, React.ReactNode> = {
       <A project={Project.Mayan} href="https://mayan.finance/">
         Mayan
       </A>{' '}
-      to boostrap their cross-chain bridge. RockawayX provided initial liquidity
-      and we've built a largest solver transferring millions of USD value in
-      daily volumes. The solver is a software interacting with Solana and EVM
-      smart contracts and rebalances USDC and ETH between its wallets.
+      to bootstrap their cross-chain bridge. RockawayX provided initial
+      liquidity and we've built the largest solver transferring millions of USD
+      value in daily volumes. The solver is a software interacting with Solana
+      and EVM smart contracts and rebalances USDC and ETH between its wallets.
     </div>
   ),
   [Project.BlinkMate]: (
@@ -379,9 +295,10 @@ const descriptions: Record<Project, React.ReactNode> = {
       <p>
         People leave their laptop open all the time, whether they're ordering a
         coffee or stepping into a meeting. MacAway locks it for them. It watches
-        the iPhone or Apple Watch you already carry, and when that device moves
-        too far away, the Mac locks itself. If it can't tell where you are, it
-        locks anyway.
+        the iPhone, Apple Watch, AirPods or AirTag you already carry, and when
+        that device moves too far away, the Mac locks itself. If it can't tell
+        where you are, it locks anyway. When you come back, it can unlock the
+        Mac for you, too.
       </p>
       <p className="mt-2">
         Nothing gets installed on the phone, there's no account and no server.
@@ -395,6 +312,49 @@ const descriptions: Record<Project, React.ReactNode> = {
           landing page
         </A>{' '}
         and the checkout that sells and verifies licences.
+      </p>
+    </div>
+  ),
+  [Project.Joinable]: (
+    <div>
+      <p>
+        Joinable helps you find a job at a tech company worth joining. The
+        companies are picked by hand: they are well funded, respected and doing
+        interesting work.
+      </p>
+      <p className="mt-2">
+        Every day, Joinable reads each company's own hiring page and puts all
+        the open jobs in one place. You can filter them by time zone, city, role
+        or type of company, and every job links straight to the original
+        posting. Recruiters and outsourcing firms are left out.
+      </p>
+      <p className="mt-2">
+        I designed and built it myself. It's live at{' '}
+        <A project={Project.Joinable} href="https://joinable.work/">
+          joinable.work
+        </A>
+        .
+      </p>
+    </div>
+  ),
+  [Project.Klavi]: (
+    <div>
+      <p>
+        Klavi is a piano app for beginners. You put your phone or tablet on the
+        piano and play along, and Klavi hears every note.
+      </p>
+      <p className="mt-2">
+        Lessons take a few minutes and add one or two new notes at a time. You
+        win stars, unlock songs and keep a daily streak. You can play your own
+        piano, plug in a MIDI keyboard, or tap the keys on the screen.
+      </p>
+      <p className="mt-2">
+        I designed and built it myself, for iPhone, iPad, Mac and Android. Find
+        out more at{' '}
+        <A project={Project.Klavi} href="https://klaviapp.com/">
+          klaviapp.com
+        </A>
+        .
       </p>
     </div>
   ),

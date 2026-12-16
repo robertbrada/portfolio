@@ -1,0 +1,85 @@
+.dock {
+  --dock-icon: clamp(2.625rem, 13.2vw, 3.5rem);
+  --dock-padding: clamp(0.5rem, 2.2vw, 0.75rem);
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: clamp(0.5rem, 2.2vw, 0.75rem);
+  width: max-content;
+  height: calc(var(--dock-icon) + 2 * var(--dock-padding));
+  margin: 0 auto;
+  padding: var(--dock-padding);
+  border-radius: calc(var(--dock-icon) * 0.28 + var(--dock-padding));
+  background: rgb(255 255 255 / 0.72);
+  box-shadow:
+    inset 0 0 0 1px rgb(255 255 255 / 0.9),
+    0 0 0 1px rgb(20 22 27 / 0.07),
+    0 2px 4px rgb(20 22 27 / 0.04),
+    0 24px 48px -16px rgb(20 22 27 / 0.18);
+}
+
+.dock__item {
+  --dock-scale: 1;
+
+  position: relative;
+  width: calc(var(--dock-icon) * var(--dock-scale));
+}
+
+.dock__link {
+  position: relative;
+  display: block;
+  border-radius: 26.5%;
+}
+
+.dock__icon {
+  position: relative;
+  transition: filter 0.15s ease;
+}
+
+.dock__link:active .dock__icon {
+  filter: brightness(0.75);
+}
+
+/* Each icon throws a soft light of its own colour on the shelf. */
+.dock__glow {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.45;
+  filter: blur(12px) saturate(1.4);
+  transform: translateY(16%) scale(0.86);
+  pointer-events: none;
+}
+
+.dock__label {
+  position: absolute;
+  bottom: calc(100% + 0.75rem);
+  left: 50%;
+  z-index: 1;
+  padding: 0.25rem 0.7rem;
+  border-radius: 0.5rem;
+  background: rgb(255 255 255 / 0.96);
+  box-shadow:
+    0 0 0 1px rgb(20 22 27 / 0.08),
+    0 6px 16px rgb(20 22 27 / 0.14);
+  color: var(--color-ink);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateX(-50%);
+  transition: opacity 0.12s ease;
+  pointer-events: none;
+}
+
+.dock__link:focus-visible .dock__label {
+  opacity: 1;
+}
+
+@media (hover: hover) {
+  .dock__link:hover .dock__label {
+    opacity: 1;
+  }
+}

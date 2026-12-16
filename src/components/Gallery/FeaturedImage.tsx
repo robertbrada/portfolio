@@ -53,6 +53,7 @@ export const FeaturedImage = ({ images, onClick }: Props) => {
       <div className="grid grid-cols-2 gap-4">
         {images.slice(1).map(({ src, border }) => (
           <Image
+            key={src}
             onClick={() => onClick(src)}
             imageSrc={src}
             className={border ? 'border-[1px] border-[#150a5812]' : ''}

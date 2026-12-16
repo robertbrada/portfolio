@@ -1,7 +1,6 @@
 import { createFileRoute } from '@tanstack/react-router';
-import App from '../App';
-import { Project } from '../types';
+import { HomePage } from '../components/HomePage';
 
 export const Route = createFileRoute('/')({
-  component: () => <App selectedProject={Project.RobertBrada} />,
+  component: HomePage,
 });
