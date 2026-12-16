@@ -39,21 +39,11 @@ const references: Record<Project, Reference[]> = {
   [Project.Eigen]: [
     {
       type: 'web',
-      link: 'https://eigen.rockawayx.app/mainnet',
-      description: 'eigen.rockawayx.app',
-    },
-    {
-      type: 'web',
       link: 'https://www.eigenlayer.xyz/',
       description: 'eigenlayer.xyz',
     },
   ],
   [Project.Observatory]: [
-    {
-      type: 'web',
-      link: 'https://observatory.zone/',
-      description: 'observatory.zone',
-    },
     {
       type: 'x',
       link: 'https://x.com/observatoryzone',
@@ -65,13 +55,7 @@ const references: Record<Project, Reference[]> = {
       description: 'Demo video',
     },
   ],
-  [Project.RobertBrada]: [],
   [Project.SDP]: [
-    {
-      type: 'web',
-      link: 'https://smartdelegation.app/',
-      description: 'smartdelegation.app',
-    },
     {
       type: 'loom',
       link: 'https://www.loom.com/share/63751416a2b946baa0fd97af36205485?sid=dbd91a4f-0d60-47e5-be26-7bf2ce6d940a',
@@ -79,11 +63,6 @@ const references: Record<Project, Reference[]> = {
     },
   ],
   [Project.StakeBar]: [
-    {
-      type: 'web',
-      link: 'https://stakebar.io/',
-      description: 'stakebar.io',
-    },
     {
       type: 'x',
       link: 'https://x.com/StakeBar',
@@ -138,6 +117,25 @@ const references: Record<Project, Reference[]> = {
       type: 'web',
       link: 'https://macaway.app/',
       description: 'macaway.app',
+    },
+  ],
+  [Project.Joinable]: [
+    {
+      type: 'web',
+      link: 'https://joinable.work/',
+      description: 'joinable.work',
+    },
+    {
+      type: 'x',
+      link: 'https://x.com/joinable_work',
+      description: '@joinable_work',
+    },
+  ],
+  [Project.Klavi]: [
+    {
+      type: 'web',
+      link: 'https://klaviapp.com/',
+      description: 'klaviapp.com',
     },
   ],
 };

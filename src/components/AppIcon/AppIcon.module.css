@@ -1,0 +1,66 @@
+.app-icon {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 1;
+  border-radius: 28%;
+}
+
+/* Drawn on top, so icons with white parts keep their shape on a white card. */
+.app-icon::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px rgb(20 22 27 / 0.1);
+}
+
+.app-icon__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.app-icon__image--blink {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  animation: blink 5.6s step-end infinite;
+}
+
+/* One blink, then a quick double blink. Each value holds until the next one. */
+@keyframes blink {
+  0% {
+    opacity: 0;
+  }
+
+  40% {
+    opacity: 1;
+  }
+
+  43% {
+    opacity: 0;
+  }
+
+  90% {
+    opacity: 1;
+  }
+
+  92.5% {
+    opacity: 0;
+  }
+
+  95% {
+    opacity: 1;
+  }
+
+  97.5% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app-icon__image--blink {
+    animation: none;
+  }
+}

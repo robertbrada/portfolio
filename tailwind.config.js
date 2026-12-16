@@ -13,12 +13,6 @@ export default {
       },
     },
     extend: {
-      fontFamily: {
-        sans: ['var(--rxst-font-sans)'],
-        mono: ['var(--rxst-font-mono)'],
-        headline: ['SF Pro Display Bold'],
-        headline2: ['Satoshi'],
-      },
       colors: {
         'stakebar-1': '#6B43EE',
         'stakebar-2': '#ce5fff',
@@ -26,8 +20,6 @@ export default {
         'observatory-2': '#5bc0b4',
         'sdp-1': '#3A61F9',
         'sdp-2': '#3aa3f9',
-        'about-1': '#2D3748',
-        'about-2': '#4479ec',
         'croco-1': '#34A13C',
         'croco-2': '#8fbe20',
         'trezor-1': '#000000',
@@ -44,6 +36,8 @@ export default {
         'promptbar-2': '#7C5CF5',
         'macaway-1': '#0A7A35',
         'macaway-2': '#16A34A',
+        'joinable-2': '#6A7100',
+        'klavi-2': '#295FFC',
         'text-1': '#2D3748',
         'text-2': '#606d81',
         'text-3': '#CBD5E0',

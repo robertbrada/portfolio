@@ -1,0 +1,19 @@
+.platforms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  color: var(--color-ink-2);
+  font-size: 0.875rem;
+}
+
+.platforms__item {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+}
+
+.platforms__icon {
+  flex-shrink: 0;
+  width: auto;
+  height: 1rem;
+}

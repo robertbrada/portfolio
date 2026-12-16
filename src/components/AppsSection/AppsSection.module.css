@@ -1,0 +1,22 @@
+.group {
+  margin-top: 2rem;
+}
+
+.group__title {
+  margin-bottom: 0.875rem;
+  font-weight: 600;
+}
+
+/* As many equal columns as there are apps, so every row is full. */
+.group__apps {
+  display: grid;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  gap: 1.25rem;
+}
+
+@media (max-width: 900px) {
+  .group__apps {
+    grid-auto-flow: row;
+  }
+}

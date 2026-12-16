@@ -1,0 +1,13 @@
+.section-title__title {
+  font-size: clamp(1.875rem, 4vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+}
+
+.section-title__text {
+  margin-top: 0.5rem;
+  color: var(--color-ink-2);
+  font-size: 1.0625rem;
+  text-wrap: pretty;
+}

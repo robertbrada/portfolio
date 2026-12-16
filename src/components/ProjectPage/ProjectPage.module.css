@@ -1,0 +1,50 @@
+.project {
+  padding-top: clamp(1.5rem, 4vw, 3rem);
+}
+
+.project__back {
+  display: inline-flex;
+  gap: 0.4rem;
+  color: var(--color-ink-2);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.project__back:hover {
+  color: var(--color-ink);
+}
+
+.project__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.25rem;
+  margin: 1.75rem 0 2rem;
+}
+
+.project__icon {
+  width: 4rem;
+}
+
+.project__title {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+}
+
+.project__action {
+  margin-left: auto;
+}
+
+@media (max-width: 640px) {
+  .project__icon {
+    width: 3.5rem;
+  }
+
+  .project__action {
+    width: 100%;
+    margin-left: 0;
+  }
+}

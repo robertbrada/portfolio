@@ -2,7 +2,6 @@ import { Project } from './types';
 
 // Map Project enum to URL-friendly slugs
 export const projectToSlug: Record<Project, string> = {
-  [Project.RobertBrada]: 'about',
   [Project.StakeBar]: 'stakebar',
   [Project.SDP]: 'sdp',
   [Project.Observatory]: 'observatory',
@@ -14,6 +13,8 @@ export const projectToSlug: Record<Project, string> = {
   [Project.BlinkMate]: 'blinkmate',
   [Project.PromptBar]: 'promptbar',
   [Project.MacAway]: 'macaway',
+  [Project.Joinable]: 'joinable',
+  [Project.Klavi]: 'klavi',
 };
 
 // Reverse mapping: slug to Project enum

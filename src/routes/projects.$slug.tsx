@@ -1,5 +1,5 @@
 import { createFileRoute, notFound, Link } from '@tanstack/react-router';
-import App from '../App';
+import { ProjectPage } from '../components/ProjectPage';
 import { getProjectFromSlug } from '../routeMapping';
 
 function NotFoundComponent() {
@@ -36,5 +36,5 @@ export const Route = createFileRoute('/projects/$slug')({
 
 function ProjectRoute() {
   const { project } = Route.useRouteContext();
-  return <App selectedProject={project} />;
+  return <ProjectPage project={project} />;
 }

@@ -2,104 +2,55 @@
 @tailwind components;
 @tailwind utilities;
 
-@font-face {
-  font-family: 'SF Pro Display Bold';
-  src:
-    local('SF Pro Display Bold'),
-    url('./assets/fonts/SF_Pro_Display_Bold/SF-Pro-Display-Bold.ttf');
-}
-
-@font-face {
-  font-family: 'Satoshi';
-  src: local('Satoshi'), url('./assets/fonts/Satoshi/Satoshi.ttf');
-  font-weight: medium;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'Satoshi';
-  src: local('Satoshi'), url('./assets/fonts/Satoshi/Satoshi-Medium.ttf');
-  font-weight: bold;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'TT Satoshi';
-  src:
-    local('TT Satoshi'), url('./assets/fonts/TTSatoshi/TTSatoshi-Medium.otf');
-  font-weight: normal;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'Sohne';
-  src: local('Sohne'), url('./assets/fonts/Sohne/sohne-400-normal.woff');
-  font-weight: normal;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'Haffer';
-  src: local('Haffer'), url('./assets/fonts/Haffer/Haffer-Regular.c817e5bb');
-  font-weight: normal;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'Haffer';
-  src: local('Haffer'), url('./assets/fonts/Haffer/Haffer-Light.b477605d');
-  font-weight: light;
-  font-style: normal;
-}
-
-/* @font-face {
-  font-family: "Satoshi";
-  src: local("Satoshi"), url("./assets/fonts/Satoshi/Satoshi-Bold.ttf");
-  font-weight: bold;
-  font-style: normal;
-} */
-
-* {
-  box-sizing: border-box;
-}
-
 :root {
-  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
-  /* font-family: "SF Pro Display Bold"; */
-  font-family: 'Satoshi';
-  /* font-family: "Haffer"; */
-  /* font-family: "TT Satoshi"; */
-  /* font-family: "Source Serif Pro", serif; */
-  /* font-family: "Cabin Variable", sans-serif; */
-  /* font-family: "Poppins", sans-serif; */
-  /* font-family: "Lexend Deca Variable", sans-serif; */
-  /* font-family: "Rubik Variable", sans-serif; */
+  --color-page: #f5f6f8;
+  --color-surface: #fff;
+  --color-ink: #14161b;
+  --color-ink-2: #555b68;
+  --color-ink-3: #686e7b;
+  --color-line: rgb(20 22 27 / 0.08);
+  --color-line-strong: rgb(20 22 27 / 0.12);
+
+  --color-focus: #757c8a;
+
+  --radius-card: 1.25rem;
+  --shadow-card:
+    0 0 0 1px rgb(20 22 27 / 0.05), 0 1px 2px rgb(20 22 27 / 0.04),
+    0 8px 24px -16px rgb(20 22 27 / 0.12);
+  --shadow-card-hover:
+    0 0 0 1px rgb(20 22 27 / 0.08), 0 1px 2px rgb(20 22 27 / 0.04),
+    0 18px 36px -18px rgb(20 22 27 / 0.24);
+  --page-width: min(75rem, 100% - 2 * clamp(1rem, 4vw, 2.5rem));
+
+  color-scheme: light;
+  font-family: 'Satoshi', system-ui, sans-serif;
   line-height: 1.5;
-  /* font-weight: lighter; */
+  -webkit-font-smoothing: antialiased;
+}
 
-  /* color-scheme: light dark; */
-  /* color: rgba(255, 255, 255, 0.87); */
-  /* background-color: #242424; */
+html {
+  /* Keeps the sticky header off the section you jump to. */
+  scroll-padding-top: 6rem;
+}
 
-  /* font-synthesis: none; */
-  /* text-rendering: optimizeLegibility; */
-  /* -webkit-font-smoothing: antialiased; */
-  /* -moz-osx-font-smoothing: grayscale; */
-
-  padding: 0;
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
 }
 
 body {
-  margin: 0;
-  padding: 0;
-  max-width: 1280px;
-  margin: 0 auto;
+  background: var(--color-page);
+  color: var(--color-ink);
 }
 
-article {
-  max-width: 400px;
-  padding: 20px;
-  background-color: aqua;
+::selection {
+  background: rgb(20 22 27 / 0.14);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 3px;
 }
 
 .image-container {
@@ -168,30 +119,13 @@ article {
   box-shadow: 0px 5px 46px -10px rgba(29, 29, 33, 0.5);
 }
 
-@media (max-width: 600px) {
-  article {
-    padding: 20px;
-  }
-}
-
-body {
-  /* background: #151515; */
-
-  /* width: 100vw;
-  height: 100vh;
-  overflow: hidden;
-  padding: 0;
-  display: flex;
-  justify-content: center;
-  align-items: center; */
-}
-
 .example-container {
   position: fixed;
   left: 0;
   top: 0;
   bottom: 0;
   right: 0;
+  z-index: 20;
   /* width: 100vw;
   height: 100vh; */
   display: flex;

@@ -1,0 +1,18 @@
+.content {
+  display: grid;
+  grid-template-columns: minmax(0, 42rem) minmax(0, 14rem);
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.content__text {
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+}
