@@ -1,6 +1,8 @@
 import { Link } from '@tanstack/react-router';
 import { getAppByProject } from '../../apps';
+import { getProjectPageMeta } from '../../pageMeta';
 import type { Project } from '../../types';
+import { usePageTitle } from '../../usePageTitle';
 import { AppIcon } from '../AppIcon';
 import { ButtonLink } from '../ButtonLink';
 import { Content } from '../Content';
@@ -8,6 +10,7 @@ import { Layout } from '../Layout';
 import styles from './ProjectPage.module.css';
 
 export function ProjectPage({ project }: { project: Project }) {
+  usePageTitle(getProjectPageMeta(project).title);
   const app = getAppByProject(project);
   const parentSection = app ? 'apps' : 'work';
 
