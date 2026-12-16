@@ -49,8 +49,7 @@ export const workPlaces: WorkPlace[] = [
       },
       {
         title: '$AZTEC token sale',
-        description:
-          'The first sale on Uniswap CCA. People placed 19,388 ETH in bids.',
+        description: 'The first sale on Uniswap CCA, with $60M raised.',
         image: tokenSale,
         link: { type: 'external', href: 'https://sale.aztec.network/' },
       },
