@@ -15,10 +15,16 @@ interface Props {
 interface ImageProps {
   className?: string;
   imageSrc: string;
+  description?: string;
   onClick: (src: string) => void;
 }
 
-const Image = ({ className, imageSrc, onClick }: ImageProps) => {
+const Image = ({
+  className,
+  imageSrc,
+  description = '',
+  onClick,
+}: ImageProps) => {
   return (
     <div
       className={cx(
@@ -32,7 +38,7 @@ const Image = ({ className, imageSrc, onClick }: ImageProps) => {
       <img
         className={cx(largeImageClass, 'rounded-sm')}
         src={imageSrc}
-        alt=""
+        alt={description}
       />
       <div className={cx(classes.middle, 'rounded-sm')}>
         <ExpandIcon className={`h-[4rem] w-auto`} />
@@ -47,15 +53,17 @@ export const FeaturedImage = ({ images, onClick }: Props) => {
       <Image
         onClick={() => onClick(images[0].src)}
         imageSrc={images[0].src}
+        description={images[0].description}
         className={images[0].border ? 'border-[1px] border-[#150a5812]' : ''}
       />
 
       <div className="grid grid-cols-2 gap-4">
-        {images.slice(1).map(({ src, border }) => (
+        {images.slice(1).map(({ src, border, description }) => (
           <Image
             key={src}
             onClick={() => onClick(src)}
             imageSrc={src}
+            description={description}
             className={border ? 'border-[1px] border-[#150a5812]' : ''}
           />
         ))}

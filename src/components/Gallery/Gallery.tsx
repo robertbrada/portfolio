@@ -120,6 +120,7 @@ export const Gallery = ({ images, firstImage }: GalleryProps) => {
           <img
             className={cx(classes.img, 'rounded-sm')}
             src={images[imageIndex].src}
+            alt={images[imageIndex].description ?? ''}
           />
           {images[imageIndex].description && (
             <div

@@ -1,8 +1,11 @@
 import { Link } from '@tanstack/react-router';
+import { usePageTitle } from '../../usePageTitle';
 import { Layout } from '../Layout';
 import styles from './NotFoundPage.module.css';
 
 export function NotFoundPage() {
+  usePageTitle('Page not found - Robert Brada');
+
   return (
     <Layout>
       <div className={styles['not-found']}>
