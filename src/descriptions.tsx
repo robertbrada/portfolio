@@ -349,8 +349,15 @@ const descriptions: Record<Project, React.ReactNode> = {
         piano, plug in a MIDI keyboard, or tap the keys on the screen.
       </p>
       <p className="mt-2">
-        I designed and built it myself, for iPhone, iPad, Mac and Android. Find
-        out more at{' '}
+        I designed and built it myself, for iPhone, iPad, Mac and Android. It's
+        published on{' '}
+        <A
+          project={Project.Klavi}
+          href="https://play.google.com/store/apps/details?id=com.robertbrada.piano"
+        >
+          Google Play
+        </A>
+        , and you can find out more at{' '}
         <A project={Project.Klavi} href="https://klaviapp.com/">
           klaviapp.com
         </A>
