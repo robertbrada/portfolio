@@ -42,7 +42,7 @@ To add a project page, add the project to `src/types/index.ts`. TypeScript then 
 
 - **Satoshi loads from Fontshare.** Its licence does not allow the font files in a public repository.
 - **No prices on the app cards.** They change, and each app's own site shows them.
-- **Klavi has a "Get" button before its launch.** It opens klaviapp.com, so nothing here has to change on launch day.
+- **Klavi's "Get" button opens Google Play.** The App Store version is not out yet, so the card lists only Android. Klavi's page here also links to klaviapp.com.
 - **Work dates follow LinkedIn.** The ETHOnline date comes from ETHGlobal.
 - **No links to Observatory, StakeBar, Smart Delegation App and EigenBeat.** Those sites are offline. Their demo videos are linked instead.
 - **Every project page has its own HTML file.** `vite/staticPages.ts` creates them during the build, together with `sitemap.xml`. Without them GitHub Pages returns a 404 status for direct links, so search engines skip the pages. The files only differ in the title, description and address. React still draws the content.

@@ -137,6 +137,11 @@ const references: Record<Project, Reference[]> = {
       link: 'https://klaviapp.com/',
       description: 'klaviapp.com',
     },
+    {
+      type: 'web',
+      link: 'https://play.google.com/store/apps/details?id=com.robertbrada.piano',
+      description: 'Google Play',
+    },
   ],
 };
 

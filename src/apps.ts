@@ -118,16 +118,14 @@ const klavi: App = {
   id: 'klavi',
   name: 'Klavi',
   tagline: 'Learn piano the fun way.',
-  platforms: [
-    { icon: 'apple', label: 'iPhone, iPad and Mac' },
-    { icon: 'android', label: 'Android' },
-  ],
+  // Add iPhone, iPad and Mac when the App Store version is out.
+  platforms: [{ icon: 'android', label: 'Android' }],
   icon: klaviIcon,
   preview: klaviSong,
   action: {
     shortLabel: 'Get',
-    label: 'Get Klavi',
-    href: 'https://klaviapp.com/',
+    label: 'Google Play',
+    href: 'https://play.google.com/store/apps/details?id=com.robertbrada.piano',
   },
   project: Project.Klavi,
 };
